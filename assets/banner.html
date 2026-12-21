@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<!-- Banner for github.com/nguxer/ngux.guru — a seek(t) piece rendered with the scroll-film-site skill (render-seek.js).
+     node <skill>/scripts/render-seek.js banner.html banner.mp4 --fps 30 --sub 3   (then → GIF) -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;800&family=Instrument+Serif:ital@0;1&display=block" rel="stylesheet">
+<style>
+  html, body { margin: 0; background: #0d0d0d; }
+  #stage { position: relative; width: 1280px; height: 400px; overflow: hidden; background: #0d0d0d; color: #fcfcfa; }
+  .abs { position: absolute; left: 0; top: 0; }
+  .mask { position: absolute; overflow: hidden; }
+  #name { font: 800 104px/1 "Inter Tight", sans-serif; letter-spacing: -0.045em; white-space: nowrap; }
+  #name span { display: inline-block; }
+  #line { font: 500 34px/1.1 "Inter Tight", sans-serif; letter-spacing: -0.02em; white-space: nowrap; color: #d9d9d4; }
+  #line i { font: italic 40px "Instrument Serif", serif; color: #ff4533; letter-spacing: 0; }
+  #meta { font: 600 13px/1 "Inter Tight", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: #8a8a86; white-space: nowrap; }
+  #dot { width: 22px; height: 22px; border-radius: 50%; background: #ff4533; }
+  #rule { height: 1px; background: #2a2a28; }
+  #glow { width: 520px; height: 520px; border-radius: 50%; background: radial-gradient(circle, rgba(255,69,51,.22), rgba(255,69,51,0) 62%); }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="abs" id="glow"></div>
+  <div class="abs" id="rule"></div>
+  <div class="mask" id="nameMask"><div class="abs" id="name"></div></div>
+  <div class="mask" id="lineMask"><div class="abs" id="line">Websites people <i>stop scrolling</i> for.</div></div>
+  <div class="mask" id="metaMask"><div class="abs" id="meta">NitiBhav Creative Consulting &nbsp;·&nbsp; Delhi NCR &nbsp;·&nbsp; Bengaluru &nbsp;·&nbsp; Toronto</div></div>
+  <div class="abs" id="dot"></div>
+</div>
+<script>
+const BPM = 120, BEAT = 0.5, BAR = 2;
+window.DURATION = 6; window.SIZE = [1280, 400];
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+const expoOut = (x) => (x >= 1 ? 1 : 1 - Math.pow(2, -10 * x));
+const expoIn = (x) => (x <= 0 ? 0 : Math.pow(2, 10 * x - 10));
+const lerp = (a, b, k) => a + (b - a) * k;
+function spring(t, t0, f = 2.6, z = 0.6) {
+  const x = t - t0; if (x <= 0) return 0;
+  const w = 2 * Math.PI * f, wd = w * Math.sqrt(1 - z * z);
+  return 1 - Math.exp(-z * w * x) * (Math.cos(wd * x) + (z * w / wd) * Math.sin(wd * x));
+}
+const $ = (id) => document.getElementById(id);
+const NAME = "Nitin Gupta";
+$("name").innerHTML = [...NAME].map((c) => `<span>${c === " " ? "&nbsp;" : c}</span>`).join("");
+const L = 88, TOP = 92;
+let nW, nH, lW, lH, mW, mH, chars;
+function layout() {
+  nW = $("name").offsetWidth; nH = $("name").offsetHeight; lW = $("line").offsetWidth; lH = $("line").offsetHeight;
+  mW = $("meta").offsetWidth; mH = $("meta").offsetHeight; chars = [...$("name").children];
+  Object.assign($("nameMask").style, { left: L + "px", top: TOP + "px", width: nW + 40 + "px", height: nH + 6 + "px" });
+  Object.assign($("lineMask").style, { left: L + "px", top: TOP + nH + 26 + "px", width: lW + 10 + "px", height: lH + 8 + "px" });
+  Object.assign($("metaMask").style, { left: L + "px", top: 400 - 62 + "px", width: mW + 10 + "px", height: mH + 6 + "px" });
+}
+window.seek = function (T) {
+  const t = ((T % DURATION) + DURATION) % DURATION;
+  const out = expoIn(prog(t, DURATION - 0.55, DURATION));          // everything exits for a clean loop
+  // letters rise from the mask line, one per 1/16 beat
+  chars.forEach((el, i) => {
+    const k = expoOut(prog(t, 0.15 + i * BEAT / 8, 0.6 + i * BEAT / 8));
+    el.style.transform = `translateY(${((1 - k) + out) * (nH + 6)}px)`;
+  });
+  // the red dot drops in on a spring and lands as the name's full stop
+  const land = spring(t, 0.9);
+  const dotX = L + nW + 8, dotY = TOP + nH - 26;
+  $("dot").style.transform = `translate(${dotX}px, ${lerp(-40, dotY, land) + out * 460}px) scale(${1 - 0.25 * Math.exp(-18 * Math.max(0, t - 1.05)) * (t > 1.05)})`;
+  // supporting line + meta rise on the next beats
+  const k2 = expoOut(prog(t, 1.5, 2.1)), k3 = expoOut(prog(t, 2.0, 2.6));
+  $("line").style.transform = `translateY(${((1 - k2) + out) * (lH + 8)}px)`;
+  $("meta").style.transform = `translateY(${((1 - k3) + out) * (mH + 6)}px)`;
+  // hairline draws across under the meta row
+  const r = expoOut(prog(t, 2.2, 3.2)) * (1 - out);
+  Object.assign($("rule").style, { width: (1280 - 2 * L) * r + "px", transform: `translate(${L}px, ${400 - 82}px)` });
+  // a slow glow drifts behind the dot (one restrained accent, no particles)
+  const gx = lerp(dotX - 260, dotX - 180, prog(t, 0, DURATION)), gy = dotY - 260;
+  $("glow").style.transform = `translate(${gx}px, ${gy}px)`;
+  $("glow").style.opacity = expoOut(prog(t, 1.0, 2.0)) * (1 - out);
+};
+document.fonts.ready.then(() => { layout(); window.READY = true; seek(0);
+  if (!navigator.webdriver) { const t0 = performance.now(); (function f() { seek((performance.now() - t0) / 1000); requestAnimationFrame(f); })(); } });
+</script>
+</body>
+</html>
