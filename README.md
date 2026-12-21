@@ -28,6 +28,9 @@ Smash burgers in Etobicoke, Toronto. An exploded burger, every layer floating, s
 
 A 90-day ECM/ECU training centre in Greater Noida. The hero is a Bosch EDC17 board in 3D, the exact unit students learn to repair. [woslearning.in](https://woslearning.in/)
 
+> “We wanted a 3D website of our product, one that shows how good we are. The website is remarkable. It tells people we are already in 2027.”
+> <br><sub>WOS Learning</sub>
+
 ### [ZivCOMMS](https://zivcomms.in/)
 
 <a href="https://zivcomms.in/"><img src="assets/work/06-feature.jpg" alt="ZivCOMMS on desktop and mobile" width="100%"></a>
@@ -50,17 +53,17 @@ My own site, in Toronto. Thirteen years of craft and zero shortcuts, in one page
 
 <a href="https://nitibhav.com/"><img src="assets/work/15-feature.jpg" alt="NBCC on desktop and mobile" width="100%"></a>
 
-NitiBhav, our agency. Logos, packs, feeds and street stunts that make brands impossible to ignore. [nitibhav.com](https://nitibhav.com/)
+NitiBhav, our agency, and our legacy. State of the art, built to the standard we sell. Logos, packs, feeds and street stunts that make brands impossible to ignore. [nitibhav.com](https://nitibhav.com/)
 
 ### Ten more
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://splendidfotos.com/"><img src="assets/work/02-thumb.jpg" alt="Splendid Fotos" width="100%"></a><br><b><a href="https://splendidfotos.com/">Splendid Fotos</a></b><br><sub>Editorial wedding photography, Toronto</sub></td>
-<td width="50%" valign="top"><a href="https://theworldofservice.com/"><img src="assets/work/03-thumb.jpg" alt="World Of Service" width="100%"></a><br><b><a href="https://theworldofservice.com/">World Of Service</a></b><br><sub>Multi-brand car care, Noida. A car built from particles</sub></td>
+<td width="50%" valign="top"><a href="https://splendidfotos.com/"><img src="assets/work/02-thumb.jpg" alt="Splendid Fotos" width="100%"></a><br><b><a href="https://splendidfotos.com/">Splendid Fotos</a></b><br><sub>Editorial wedding photography, Toronto</sub><br><sub><i>“A timeless website. The look and feel is completely new and refreshed, and we absolutely love it.”</i> Splendid Fotos</sub></td>
+<td width="50%" valign="top"><a href="https://theworldofservice.com/"><img src="assets/work/03-thumb.jpg" alt="World Of Service" width="100%"></a><br><b><a href="https://theworldofservice.com/">World Of Service</a></b><br><sub>Multi-brand car care, Noida. A car built from particles</sub><br><sub><i>“Nitin and team put us on the map with a world-class website built for 2027. We couldn’t imagine anyone else doing it. It’s far better than anything we’ve had.”</i> World Of Service</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://app.theworldofservice.com/"><img src="assets/work/04-thumb.jpg" alt="WOS App" width="100%"></a><br><b><a href="https://app.theworldofservice.com/">WOS App</a></b><br><sub>The staff console behind World Of Service</sub></td>
+<td width="50%" valign="top"><a href="https://app.theworldofservice.com/"><img src="assets/work/04-thumb.jpg" alt="WOS App" width="100%"></a><br><b><a href="https://app.theworldofservice.com/">WOS App</a></b><br><sub>The software behind World Of Service: end-to-end billing, customer CRM and WhatsApp in one dashboard. An attendance and payroll app is in build.</sub></td>
 <td width="50%" valign="top"><a href="https://clever-stroopwafel-eee1ef.netlify.app/"><img src="assets/work/08-thumb.jpg" alt="Kaamdhenu" width="100%"></a><br><b><a href="https://clever-stroopwafel-eee1ef.netlify.app/">Kaamdhenu</a></b><br><sub>Real estate, Navi Mumbai, since 1955</sub></td>
 </tr>
 <tr>
@@ -73,7 +76,7 @@ NitiBhav, our agency. Logos, packs, feeds and street stunts that make brands imp
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://dardeishq.online/"><img src="assets/work/13-thumb.jpg" alt="Dard-e-Ishq" width="100%"></a><br><b><a href="https://dardeishq.online/">Dard-e-Ishq</a></b><br><sub>"Songs that sound like you"</sub></td>
-<td width="50%" valign="top"><a href="https://uxin.work/"><img src="assets/work/14-thumb.jpg" alt="UXin" width="100%"></a><br><b><a href="https://uxin.work/">UXin</a></b><br><sub>My AI-native UX consulting practice</sub></td>
+<td width="50%" valign="top"><a href="https://uxin.work/"><img src="assets/work/14-thumb.jpg" alt="UXin" width="100%"></a><br><b><a href="https://uxin.work/">UXin</a></b><br><sub>A personal project: making AI products feel and work better, for the humans who use them</sub></td>
 </tr>
 </table>
 
@@ -83,7 +86,10 @@ NitiBhav, our agency. Logos, packs, feeds and street stunts that make brands imp
 
 | Client | What we did | What happened |
 |---|---|---|
-| Nivika ChemoPharma | Website design | "A stunning website that truly reflects our values." Satyan Vipul Mangalbhai Patel, CEO |
+| World Of Service | Website, then their software: billing, CRM and WhatsApp in one dashboard. Attendance and payroll app in build | “It’s far better than anything we’ve had.” They came back for the software |
+| Nivika ChemoPharma | Website design | “A stunning website that truly reflects our values.” Satyan Vipul Mangalbhai Patel, CEO |
+| Splendid Fotos | Website redesign | “A timeless website… we absolutely love it.” |
+| WOS Learning | 3D product website | “The website is remarkable.” |
 | Tax Partner App | Social media | Followers tripled in three months |
 | ZivComms | Social strategy | Leads up 40% |
 
