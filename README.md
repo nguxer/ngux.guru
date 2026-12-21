@@ -35,7 +35,10 @@ A 90-day ECM/ECU training centre in Greater Noida. The hero is a Bosch EDC17 boa
 
 <a href="https://zivcomms.in/"><img src="assets/work/06-feature.jpg" alt="ZivCOMMS on desktop and mobile" width="100%"></a>
 
-An independent PR and communications firm. "We engineer perceptions": authority built in black and orange. Social strategy for the same client lifted leads 40%. [zivcomms.in](https://zivcomms.in/)
+An independent PR and communications firm. "We engineer perceptions": authority built in black and orange. [zivcomms.in](https://zivcomms.in/)
+
+> “Our social media lacked direction until NitiBhav stepped in. Their strategies increased our leads by 40%, and our brand has never looked better.”
+> <br><sub>Geetika G, Co-founder, ZivComms</sub>
 
 ### [NIVIKA](https://nivika.life/)
 
@@ -53,25 +56,28 @@ My own site, in Toronto. Thirteen years of craft and zero shortcuts, in one page
 
 <a href="https://nitibhav.com/"><img src="assets/work/15-feature.jpg" alt="NBCC on desktop and mobile" width="100%"></a>
 
-NitiBhav, our agency, and our legacy. State of the art, built to the standard we sell. Logos, packs, feeds and street stunts that make brands impossible to ignore. [nitibhav.com](https://nitibhav.com/)
+NitiBhav, our agency. Logos, packs, feeds and street stunts that make brands impossible to ignore, built to the standard we sell. [nitibhav.com](https://nitibhav.com/)
+
+> “This is our legacy. State of the art.”
+> <br><sub>Bhavna Negi, Co-founder, NitiBhav</sub>
 
 ### Ten more
 
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://splendidfotos.com/"><img src="assets/work/02-thumb.jpg" alt="Splendid Fotos" width="100%"></a><br><b><a href="https://splendidfotos.com/">Splendid Fotos</a></b><br><sub>Editorial wedding photography, Toronto</sub><br><sub><i>“A timeless website. The look and feel is completely new and refreshed, and we absolutely love it.”</i> Splendid Fotos</sub></td>
-<td width="50%" valign="top"><a href="https://theworldofservice.com/"><img src="assets/work/03-thumb.jpg" alt="World Of Service" width="100%"></a><br><b><a href="https://theworldofservice.com/">World Of Service</a></b><br><sub>Multi-brand car care, Noida. A car built from particles</sub><br><sub><i>“Nitin and team put us on the map with a world-class website built for 2027. We couldn’t imagine anyone else doing it. It’s far better than anything we’ve had.”</i> World Of Service</sub></td>
+<td width="50%" valign="top"><a href="https://theworldofservice.com/"><img src="assets/work/03-thumb.jpg" alt="World Of Service" width="100%"></a><br><b><a href="https://theworldofservice.com/">World Of Service</a></b><br><sub>Multi-brand car care, Noida. A car built from particles</sub><br><sub><i>“Nitin and team put us on the map with a world-class website built for 2027. We couldn’t imagine anyone else doing it. It’s far better than anything we’ve had.”</i> Anupam Shukla, World Of Service</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://app.theworldofservice.com/"><img src="assets/work/04-thumb.jpg" alt="WOS App" width="100%"></a><br><b><a href="https://app.theworldofservice.com/">WOS App</a></b><br><sub>The software behind World Of Service: end-to-end billing, customer CRM and WhatsApp in one dashboard. An attendance and payroll app is in build.</sub></td>
-<td width="50%" valign="top"><a href="https://clever-stroopwafel-eee1ef.netlify.app/"><img src="assets/work/08-thumb.jpg" alt="Kaamdhenu" width="100%"></a><br><b><a href="https://clever-stroopwafel-eee1ef.netlify.app/">Kaamdhenu</a></b><br><sub>Real estate, Navi Mumbai, since 1955</sub></td>
+<td width="50%" valign="top"><a href="https://clever-stroopwafel-eee1ef.netlify.app/"><img src="assets/work/08-thumb.jpg" alt="Kaamdhenu" width="100%"></a><br><b><a href="https://clever-stroopwafel-eee1ef.netlify.app/">Kaamdhenu</a></b><br><sub>Real estate, Navi Mumbai, since 1955. Built for Rudra, Kaamdhenu Builders</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://ilinzo.netlify.app/"><img src="assets/work/09-thumb.jpg" alt="ILINZO" width="100%"></a><br><b><a href="https://ilinzo.netlify.app/">ILINZO</a></b><br><sub>A creator-brand agency: "We go first"</sub></td>
-<td width="50%" valign="top"><a href="https://cafeaimer.netlify.app/"><img src="assets/work/10-thumb.jpg" alt="Cafe Aimer" width="100%"></a><br><b><a href="https://cafeaimer.netlify.app/">Cafe Aimer</a></b><br><sub>Specialty coffee, Noida: "Liquid energy"</sub></td>
+<td width="50%" valign="top"><a href="https://cafeaimer.netlify.app/"><img src="assets/work/10-thumb.jpg" alt="Cafe Aimer" width="100%"></a><br><b><a href="https://cafeaimer.netlify.app/">Cafe Aimer</a></b><br><sub>Specialty coffee, Noida: "Liquid energy". Built for Sandeep, Café Aimer</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://aha-oil.netlify.app/"><img src="assets/work/11-thumb.jpg" alt="AHA Oil" width="100%"></a><br><b><a href="https://aha-oil.netlify.app/">AHA Oil</a></b><br><sub>Cold-pressed mustard oil, Greater Noida</sub></td>
+<td width="50%" valign="top"><a href="https://aha-oil.netlify.app/"><img src="assets/work/11-thumb.jpg" alt="AHA Oil" width="100%"></a><br><b><a href="https://aha-oil.netlify.app/">AHA Oil</a></b><br><sub>Cold-pressed mustard oil, Greater Noida. Built for Meenakshi, AH HA Oils</sub></td>
 <td width="50%" valign="top"><a href="https://satyanpatel.com/"><img src="assets/work/12-thumb.jpg" alt="Satyan Patel" width="100%"></a><br><b><a href="https://satyanpatel.com/">Satyan Patel</a></b><br><sub>Wildlife photography</sub></td>
 </tr>
 <tr>
@@ -86,12 +92,12 @@ NitiBhav, our agency, and our legacy. State of the art, built to the standard we
 
 | Client | What we did | What happened |
 |---|---|---|
-| World Of Service | Website, then their software: billing, CRM and WhatsApp in one dashboard. Attendance and payroll app in build | “It’s far better than anything we’ve had.” They came back for the software |
+| World Of Service | Website, then their software: billing, CRM and WhatsApp in one dashboard. Attendance and payroll app in build | “It’s far better than anything we’ve had.” Anupam Shukla. They came back for the software |
 | Nivika ChemoPharma | Website design | “A stunning website that truly reflects our values.” Satyan Vipul Mangalbhai Patel, CEO |
 | Splendid Fotos | Website redesign | “A timeless website… we absolutely love it.” |
 | WOS Learning | 3D product website | “The website is remarkable.” |
-| Tax Partner App | Social media | Followers tripled in three months |
-| ZivComms | Social strategy | Leads up 40% |
+| Tax Partner App | Social media | Followers tripled in three months. Tanvi Thapliyal, Social Media |
+| ZivComms | Website and social strategy | Leads up 40%. Geetika G, Co-founder |
 
 Also on the shelf and on the street: brand identity and packaging for Mahe Fragrances, and the logo and campaign for HEAD Lifestyle.
 
