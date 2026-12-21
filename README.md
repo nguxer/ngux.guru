@@ -76,7 +76,11 @@ flowchart LR
     H --> S[Ship]
 ```
 
-The skill goes public next, in this account. Star this repository to see it the day it lands.
+It's live and MIT licensed: [nguxer/scrollbased-animation-website](https://github.com/nguxer/scrollbased-animation-website)
+
+```bash
+npx skills add https://github.com/nguxer/scrollbased-animation-website --skill scroll-film-site
+```
 
 ---
 
