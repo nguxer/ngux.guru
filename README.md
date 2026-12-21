@@ -2,20 +2,84 @@
   <img src="assets/banner.gif" alt="Nitin Gupta. Websites people stop scrolling for." width="100%">
 </p>
 
-<!-- Fill in before publishing (kept as comments so nothing unverified renders):
-     YEARS: [?] years designing products and brands
-     LINKEDIN FOLLOWERS: [?]
-     PAST TEAMS / COMPANIES: [?] -->
+18 years in tech. 13 designing products. Ten of those as a UX/UI consultant inside Adobe, NCR, Pitney Bowes, Innovaccer and Nagarro.
 
-I build brands and websites that get talked about, and I open-source the machine that builds them.
+Now I design the trust layer for AI products and build websites that get talked about. Then I open-source the machine that builds them.
 
-Co-founder of [NitiBhav Creative Consulting](https://nitibhav.com) with Bhavna Negi. We make logos, packaging, social feeds, street campaigns and websites for startups in Delhi, Noida, Bengaluru and Toronto. Every price is on our website, and every client gets every file.
+I founded RethinkingUX, a community of 50,000+ designers, and co-founded [NitiBhav Creative Consulting](https://nitibhav.com) with Bhavna Negi. We make logos, packaging, social feeds, street campaigns and websites for startups. Every price is on our website, and every client gets every file. I work from Toronto and Delhi NCR.
 
-I write about UX, AI and product design on [LinkedIn](https://linkedin.com/in/beingniting) as @beingniting.
+[ngux.guru](https://ngux.guru) · [uxin.work](https://uxin.work) · [LinkedIn @beingniting](https://linkedin.com/in/beingniting)
 
 ---
 
-## The work clients paid for
+## Sixteen sites, all live
+
+Designed and built by me and NitiBhav. Every link below was checked live on 21 December 2026. Click a screenshot to open the site.
+
+### [NOAH Burgers](https://noah-burgers.com/)
+
+<a href="https://noah-burgers.com/"><img src="assets/work/01-feature.jpg" alt="NOAH Burgers on desktop and mobile" width="100%"></a>
+
+Smash burgers in Etobicoke, Toronto. An exploded burger, every layer floating, sells the product before anyone opens the menu. [noah-burgers.com](https://noah-burgers.com/)
+
+### [WOS Learning](https://woslearning.in/)
+
+<a href="https://woslearning.in/"><img src="assets/work/05-feature.jpg" alt="WOS Learning on desktop and mobile" width="100%"></a>
+
+A 90-day ECM/ECU training centre in Greater Noida. The hero is a Bosch EDC17 board in 3D, the exact unit students learn to repair. [woslearning.in](https://woslearning.in/)
+
+### [ZivCOMMS](https://zivcomms.in/)
+
+<a href="https://zivcomms.in/"><img src="assets/work/06-feature.jpg" alt="ZivCOMMS on desktop and mobile" width="100%"></a>
+
+An independent PR and communications firm. "We engineer perceptions": authority built in black and orange. Social strategy for the same client lifted leads 40%. [zivcomms.in](https://zivcomms.in/)
+
+### [NIVIKA](https://nivika.life/)
+
+<a href="https://nivika.life/"><img src="assets/work/07-feature.jpg" alt="NIVIKA on desktop and mobile" width="100%"></a>
+
+Generic APIs and process development in Ankleshwar, since 1993. The commercial portfolio is drawn as a live chromatogram. A concept build. [nivika.life](https://nivika.life/)
+
+### [NGUX](https://ngux.guru/)
+
+<a href="https://ngux.guru/"><img src="assets/work/16-feature.jpg" alt="NGUX on desktop and mobile" width="100%"></a>
+
+My own site, in Toronto. Thirteen years of craft and zero shortcuts, in one page. [ngux.guru](https://ngux.guru/)
+
+### [NBCC](https://nitibhav.com/)
+
+<a href="https://nitibhav.com/"><img src="assets/work/15-feature.jpg" alt="NBCC on desktop and mobile" width="100%"></a>
+
+NitiBhav, our agency. Logos, packs, feeds and street stunts that make brands impossible to ignore. [nitibhav.com](https://nitibhav.com/)
+
+### Ten more
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://splendidfotos.com/"><img src="assets/work/02-thumb.jpg" alt="Splendid Fotos" width="100%"></a><br><b><a href="https://splendidfotos.com/">Splendid Fotos</a></b><br><sub>Editorial wedding photography, Toronto</sub></td>
+<td width="50%" valign="top"><a href="https://theworldofservice.com/"><img src="assets/work/03-thumb.jpg" alt="World Of Service" width="100%"></a><br><b><a href="https://theworldofservice.com/">World Of Service</a></b><br><sub>Multi-brand car care, Noida. A car built from particles</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://app.theworldofservice.com/"><img src="assets/work/04-thumb.jpg" alt="WOS App" width="100%"></a><br><b><a href="https://app.theworldofservice.com/">WOS App</a></b><br><sub>The staff console behind World Of Service</sub></td>
+<td width="50%" valign="top"><a href="https://clever-stroopwafel-eee1ef.netlify.app/"><img src="assets/work/08-thumb.jpg" alt="Kaamdhenu" width="100%"></a><br><b><a href="https://clever-stroopwafel-eee1ef.netlify.app/">Kaamdhenu</a></b><br><sub>Real estate, Navi Mumbai, since 1955</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://ilinzo.netlify.app/"><img src="assets/work/09-thumb.jpg" alt="ILINZO" width="100%"></a><br><b><a href="https://ilinzo.netlify.app/">ILINZO</a></b><br><sub>A creator-brand agency: "We go first"</sub></td>
+<td width="50%" valign="top"><a href="https://cafeaimer.netlify.app/"><img src="assets/work/10-thumb.jpg" alt="Cafe Aimer" width="100%"></a><br><b><a href="https://cafeaimer.netlify.app/">Cafe Aimer</a></b><br><sub>Specialty coffee, Noida: "Liquid energy"</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://aha-oil.netlify.app/"><img src="assets/work/11-thumb.jpg" alt="AHA Oil" width="100%"></a><br><b><a href="https://aha-oil.netlify.app/">AHA Oil</a></b><br><sub>Cold-pressed mustard oil, Greater Noida</sub></td>
+<td width="50%" valign="top"><a href="https://satyanpatel.com/"><img src="assets/work/12-thumb.jpg" alt="Satyan Patel" width="100%"></a><br><b><a href="https://satyanpatel.com/">Satyan Patel</a></b><br><sub>Wildlife photography</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://dardeishq.online/"><img src="assets/work/13-thumb.jpg" alt="Dard-e-Ishq" width="100%"></a><br><b><a href="https://dardeishq.online/">Dard-e-Ishq</a></b><br><sub>"Songs that sound like you"</sub></td>
+<td width="50%" valign="top"><a href="https://uxin.work/"><img src="assets/work/14-thumb.jpg" alt="UXin" width="100%"></a><br><b><a href="https://uxin.work/">UXin</a></b><br><sub>My AI-native UX consulting practice</sub></td>
+</tr>
+</table>
+
+---
+
+## What clients got
 
 | Client | What we did | What happened |
 |---|---|---|
